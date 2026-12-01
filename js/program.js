@@ -14,7 +14,7 @@ let people = [
         photo: "./img/student.jpg",
         links: [
             { text: "Контрольная 1", url: "https://anastasiabogacheva5.github.io/flowers_site/inddex.html" },
-            { text: "Контрольная 2", url: "./index22.html" }
+            { text: "Контрольная 2", url: "https://anastasiabogacheva5.github.io/flowers_kr2/./index22.html" }
         ]
     },
     {
