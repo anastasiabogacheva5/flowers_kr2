@@ -2,34 +2,22 @@
   margin: 0.2rem;
 }
 
-/* Фон страницы: розовый и сиреневый с мягкими разводами */
+/* Розовый фон с мягкими разводами */
 body {
-  min-height: 100vh;
   background-color: #fde2ef;
   background-image:
-    radial-gradient(circle at 15% 20%, #ffffff 0%, rgba(255, 255, 255, 0) 35%),
-    radial-gradient(circle at 85% 15%, #e9d5ff 0%, rgba(233, 213, 255, 0) 40%),
-    radial-gradient(circle at 70% 60%, #ffc9e0 0%, rgba(255, 201, 224, 0) 45%),
-    radial-gradient(circle at 10% 85%, #d8c4f5 0%, rgba(216, 196, 245, 0) 45%),
-    radial-gradient(circle at 90% 90%, #ffffff 0%, rgba(255, 255, 255, 0) 30%);
+    radial-gradient(circle at 15% 20%, #fff 0%, transparent 35%),
+    radial-gradient(circle at 85% 15%, #e9d5ff 0%, transparent 40%),
+    radial-gradient(circle at 20% 85%, #d8c4f5 0%, transparent 45%);
   background-attachment: fixed;
   color: #4a2040;
 }
 
-h5 {
-  font-size: 1.2rem;
-  text-align: center;
-}
+h5 { font-size: 1.2rem; text-align: center; }
+h6 { font-size: 1rem; }
+img { max-width: 100%; }
 
-h6 {
-  font-size: 1.0rem;
-  margin: 0.1rem;
-}
-
-header,
-nav,
-main,
-footer {
+header, nav, main, footer {
   padding: 1rem;
   border: 1px solid #e599c0;
   background-color: rgba(255, 255, 255, 0.55);
@@ -40,21 +28,13 @@ header {
   color: #a61e4d;
 }
 
-/* Ссылки */
+a { color: #a61e4d; }
+a:hover { color: #7048b5; }
 
-a {
-  color: #a61e4d;
-}
-
-a:hover {
-  color: #7048b5;
-}
-
-/* Навигация */
+/* Меню */
 nav ul {
   display: flex;
   flex-wrap: wrap;
-  flex-direction: row;
   justify-content: space-between;
   list-style: none;
 }
@@ -65,42 +45,17 @@ ul a {
   border: 1px solid #e599c0;
 }
 
-/* Текущая страница: рядом с названием появляется надпись */
-.active {
-  font-weight: bold;
-}
-
-.active::after {
-  content: " (Вы здесь)";
-  font-weight: normal;
-}
+/* Текущая страница */
+.active { font-weight: bold; }
+.active::after { content: " (Вы здесь)"; font-weight: normal; }
 
 /* Формы */
-label {
-  display: block;
-  margin-bottom: 1.2rem;
-}
+label { display: block; margin-bottom: 1.2rem; }
+input[type="radio"] + label { display: inline-block; margin-right: 1rem; }
+input[type="text"], input[type="email"] { display: block; width: 80%; padding: .3rem; }
+input[type="number"] { width: 4rem; padding: .3rem; }
 
-input[type="radio"] + label {
-  display: inline-block;
-  margin-right: 1rem;
-}
-
-input[type="text"],
-input[type="email"],
-input[type="password"],
-select {
-  display: block;
-  width: 80%;
-  padding: .3rem;
-}
-
-input[type="number"] {
-  width: 4rem;
-  padding: .3rem;
-}
-
-button {
+input[type="submit"] {
   padding: .5rem 1rem;
   background-color: #d6336c;
   color: white;
@@ -108,98 +63,31 @@ button {
   cursor: pointer;
 }
 
-/* Товары (карточки магазина) */
-.cards {
+/* Карточки: магазин и участники программы */
+#node_for_insert, #people-list {
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: space-around;
-}
-
-.card {
-  display: flex;
-  flex-direction: column;
-  width: 210px;
-  margin: 1.0rem;
-  padding: 1.0rem;
-  border: 1px solid #e599c0;
-  background-color: rgba(255, 255, 255, 0.7);
-}
-
-.price {
-  font-weight: bold;
-  color: #a61e4d;
-}
-
-/* Участники (студент, руководитель, менеджер) */
-.person {
-  display: flex;
-  flex-wrap: wrap;
-  margin: .25rem;
-  padding: .25rem;
-  border: 1px solid #e599c0;
-  background-color: rgba(255, 255, 255, 0.7);
-}
-
-.person img {
-  height: 200px;
-}
-
-/* Смартфон */
-max-width: 600px {
-  nav ul {
-    flex-direction: column;
-  }
-}
-/* Товары (#node_for_insert) */
-#node_for_insert {
-  display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
   justify-content: space-around;
   list-style: none;
 }
 
-#node_for_insert li {
-  display: flex;
-  flex-direction: column;
-  width: 210px;
-  margin: 1.0rem;
-  padding: 1.0rem;
-  border: 1px solid #e599c0;
-  background-color: rgba(255, 255, 255, 0.7);
-}
-
-#node_for_insert img {
-  align-self: center;
-  height: 150px;
-  max-width: 100%;
-  object-fit: cover;
-}
-
-#node_for_insert label {
-  margin-bottom: 0;
-}
-/* Участники (#people-list) */
-#people-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-}
-
-#people-list > div {
+#node_for_insert li, #people-list > div {
   display: flex;
   flex-direction: column;
   width: 230px;
-  margin: .25rem;
+  margin: .5rem;
   padding: .5rem;
   border: 1px solid #e599c0;
   background-color: rgba(255, 255, 255, 0.7);
 }
 
-#people-list img {
+#node_for_insert img, #people-list img {
   align-self: center;
-  height: 250px;
-  max-width: 100%;
+  height: 200px;
   object-fit: cover;
+}
+
+/* Смартфон */
+@media (max-width: 600px) {
+  nav ul { flex-direction: column; }
 }
