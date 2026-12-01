@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Форма заказа — цветочный магазин</title>
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h5>Цветочный магазин «Лепесток»</h5>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="./index22.html">О сайте</a></li>
+                <li><a class="active" aria-current="page" href="./form.html">Форма</a></li>
+                <li><a href="./shop.html">Магазин</a></li>
+                <li><a href="./program.html">Я и моя образовательная программа</a></li>
+            </ul>
+        </nav>
+
+        <!-- начало уникального содержания страницы -->
+        <main>
+            <h5>Заказ букета</h5>
+
+            <!-- Форма уходит методом GET на поиск Bing в новой вкладке,
+             в адресной строке будут видны параметры: customer_name, email, city, street, bouquet_name, quantity, delivery, gift_wrap -->
+            <form action="https://www.bing.com/search" target="_blank">
+                <input type="hidden" name="q" value="search">
+
+                <label>Имя заказчика:
+                    <input type="text" name="customer_name" value="Анна Иванова">
+                </label>
+
+                <label>Электронная почта:
+                    <input type="email" name="email" value="anna.ivanova@example.com">
+                </label>
+
+                <label>Город:
+                    <input type="text" name="city" value="Москва">
+                </label>
+
+                <label>Улица, дом, квартира:
+                    <input type="text" name="street" value="ул. Цветочная, д. 5, кв. 12">
+                </label>
+
+                <label>Название букета:
+                    <input type="text" name="bouquet_name" value="Нежность">
+                </label>
+
+                <label>Количество:
+                    <input type="number" name="quantity" value="1" min="1" max="20">
+                </label>
+
+                <p>Способ получения:</p>
+                <input type="radio" id="delivery_courier" name="delivery" value="courier" checked>
+                <label for="delivery_courier">Курьер</label>
+                <input type="radio" id="delivery_pickup" name="delivery" value="pickup">
+                <label for="delivery_pickup">Самовывоз</label>
+
+                <label>
+                    <input type="checkbox" name="gift_wrap" value="yes">
+                    Подарочная упаковка
+                </label>
+
+                <p>
+                    <input type="submit" value="Отправить заказ">
+                </p>
+            </form>
+        </main>
+        <!-- окончание уникального содержания страницы -->
+
+        <footer>
+            <p>© 2026 «Лепесток»</p>
+        </footer>
+    </div>
+</body>
+
+</html>
